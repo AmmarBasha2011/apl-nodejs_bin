@@ -1,20 +1,20 @@
 {
-  "name": "nodejs_bin",
-  "package": "nodejs-bin",
-  "version": "1.0.0",
-  "title": "مكتبة nodejs_bin — مكتبة nodejs للغة APL للغة APL",
-  "description": "مكتبة nodejs للغة APL. كلمات عربية للغة APL تلف حزمة nodejs.",
-  "entry": "nodejs_bin_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nodejs-bin"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nodejs_bin"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nodejs_bin"
+ "name": "nodejs_bin",
+ "package": "nodejs-bin",
+ "version": "1.0.0",
+ "title": "مكتبة nodejs_bin للغة APL",
+ "description": "مكتبة nodejs للغة APL. كلمات عربية للغة APL تلف حزمة nodejs.",
+ "entry": "nodejs_bin_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nodejs-bin"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nodejs_bin"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nodejs_bin"
 }
